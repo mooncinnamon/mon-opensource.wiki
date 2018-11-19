@@ -1,8 +1,8 @@
 Welcome to the mon-opensource wiki!
 
 
-# 1. Projcet Title & Short Desc: mon
-
+# 1. Project title & short description 
+## Project title: mon
 Super-simple monitoring program.
 
   `mon` spawned from the needlessly complex
@@ -45,7 +45,7 @@ Options:
 * main code (557 lines)
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/main-code.png)
 
-* An example of what the original project does
+An example of what the original project does
 * The most simple use of `mon(1)` is to simply keep a command running:
 
 ```js
