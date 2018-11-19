@@ -25,7 +25,27 @@ command code (250 lines)
 main code (557 lines)
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/main-code.png)
 
+* An example of what the original project does
+* The most simple use of `mon(1)` is to simply keep a command running:
+
+```js
+$ mon ./myprogram
+mon : pid 50395
+mon : child 50396
+mon : sh -c "./example/program.sh"
+one
+two
+three
+```
+
+  You may daemonize mon and disassociate from the term with `-d`:
+
+```js
+$ mon ./myprogram -d
+mon : pid 50413
+```
+
 # 4. Contribution Plan
-  B689021 문유빈
-  B489077 진호용
-  B289040 박정민
+  * B689021 문유빈
+  * B489077 진호용
+  * B289040 박정민
