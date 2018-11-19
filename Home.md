@@ -38,11 +38,11 @@ Options:
 
 # 3. Project Difficulty
 
-command code (250 lines)
+* command code (250 lines)
 
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/command-code.png)
 
-main code (557 lines)
+* main code (557 lines)
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/main-code.png)
 
 * An example of what the original project does
