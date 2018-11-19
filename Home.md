@@ -14,7 +14,7 @@ Super-simple monitoring program.
 
 # 2. Project Popularity
 
-![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/1.png)
+![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/project-popularity.png)
 
 # 3. Project Difficulty
 
