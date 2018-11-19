@@ -1,7 +1,7 @@
 Welcome to the mon-opensource wiki!
 
 
-# 1. mon
+# 1. Projcet Title & Short Desc: mon
 
 Super-simple monitoring program.
 
@@ -12,14 +12,17 @@ Super-simple monitoring program.
   to set up.
 
 
-# 2.
+# 2. Project Popularity
 
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/1.png)
 
-# 3.
+# 3. Project Difficulty
 
 command code
+
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/command-code.png)
 
 main code
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/main-code.png)
+
+# 4. Contribution Plan
