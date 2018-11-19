@@ -11,6 +11,26 @@ Super-simple monitoring program.
   in C, uses less than 400kb of memory, and is incredibly simple
   to set up.
 
+```
+
+Usage: mon [options] <command>
+
+Options:
+
+  -V, --version                 output program version
+  -h, --help                    output help information
+  -l, --log <path>              specify logfile [mon.log]
+  -s, --sleep <sec>             sleep seconds before re-executing [1]
+  -S, --status                  check status of --pidfile
+  -p, --pidfile <path>          write pid to <path>
+  -m, --mon-pidfile <path>      write mon(1) pid to <path>
+  -P, --prefix <str>            add a log prefix
+  -d, --daemonize               daemonize the program
+  -a, --attempts <n>            retry attempts within 60 seconds [10]
+  -R, --on-restart <cmd>        execute <cmd> on restarts
+  -E, --on-error <cmd>          execute <cmd> on error
+
+```
 
 # 2. Project Popularity
 
