@@ -46,6 +46,6 @@ mon : pid 50413
 ```
 
 # 4. Contribution Plan
-  * B689021 문유빈
-  * B489077 진호용
-  * B289040 박정민
+  * B689021 문유빈: Add cpu usage to log file
+  * B489077 진호용: Add network usage to log file
+  * B289040 박정민: Add memory usage to log file
