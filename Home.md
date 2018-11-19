@@ -15,3 +15,11 @@ Super-simple monitoring program.
 # 2.
 
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/1.png)
+
+# 3.
+
+command code
+![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/command-code.png)
+
+main code
+![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/main-code.png)
