@@ -18,11 +18,14 @@ Super-simple monitoring program.
 
 # 3. Project Difficulty
 
-command code
+command code (250 lines)
 
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/command-code.png)
 
-main code
+main code (557 lines)
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/main-code.png)
 
 # 4. Contribution Plan
+  B689021 문유빈
+  B489077 진호용
+  B289040 박정민
