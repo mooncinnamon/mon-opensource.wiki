@@ -9,4 +9,4 @@ Super-simple monitoring program.
   in C, uses less than 400kb of memory, and is incredibly simple
   to set up.
 
-![[https://github.com/mooncinnamon/mon-opensource/tree/master/images/1.png]]()
+![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/1.png)
