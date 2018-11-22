@@ -32,6 +32,14 @@ Options:
 
 ```
 
+```
+
+  By default `mon(1)` logs to stdio, however when daemonized it will default
+  to writing a log file named `./mon.log`. If you have several instances you may
+  wish to `--prefix` the log lines, or specify separate files.
+
+```
+
 # 2. Project Popularity
 
 ![](https://github.com/mooncinnamon/mon-opensource/blob/master/images/project-popularity.png)
