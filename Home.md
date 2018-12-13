@@ -82,3 +82,27 @@ mon : pid 50413
 
 # 5. Result
 We added 3 new features to the new original project. 
+
+1. Network
+
+```
+
+$ mon -n 
+
+```
+
+2. CPU and Memory usage
+
+```
+
+$ mon -M "./myprogram"
+mon : child 29209
+mon : sh -c "./myprogram"
+%CPU %MEM CMD
+55.5  0.5 myprogram
+%CPU %MEM CMD
+54.3  0.4 myprogram
+%CPU %MEM CMD
+55.2  0.5 myprogram
+
+```
