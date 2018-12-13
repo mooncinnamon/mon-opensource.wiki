@@ -81,9 +81,9 @@ mon : pid 50413
   * B289040 박정민: Display memory usage of the monitoring process
 
 # 5. Result
-We added 3 new features to the new original project. 
+The original features were simply to keep a command running. We wanted to add how much cpu and memory the command uses. So we added 3 new features to the original project. 
 
-1. Network
+* Network
 
 ```
 
@@ -91,7 +91,7 @@ $ mon -n
 
 ```
 
-2. CPU and Memory usage
+* CPU and Memory usage
 
 ```
 
