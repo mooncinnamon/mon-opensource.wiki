@@ -29,6 +29,8 @@ Options:
   -a, --attempts <n>            retry attempts within 60 seconds [10]
   -R, --on-restart <cmd>        execute <cmd> on restarts
   -E, --on-error <cmd>          execute <cmd> on error
+  -n, --net                     display network usage of the system
+  -M, --memory                  display memory and cpu usage
 
 ```
 
@@ -74,11 +76,9 @@ mon : pid 50413
 ```
 
 # 4. Contribution Plan
-  * B689021 문유빈: Add cpu usage to log file
-  * B489077 진호용: Add network usage to log file
-  * B289040 박정민: Add memory usage to log file
+  * B689021 문유빈: Display cpu usage of the monitoring process
+  * B489077 진호용: Display system network usage 
+  * B289040 박정민: Display memory usage of the monitoring process
 
-# 5. Add Func
-Original Program is only play process. so we make new function.
-Frist. CPU MEM usage
-Second. Network Traffic & Packet
+# 5. Result
+We added 3 new features to the new original project. 
