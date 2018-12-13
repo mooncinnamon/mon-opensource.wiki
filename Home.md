@@ -106,3 +106,6 @@ mon : sh -c "./myprogram"
 55.2  0.5 myprogram
 
 ```
+
+# 6. Restrictions
+Options we added are not meant to be used for monitoring programs that don't use the cpu a lot. Also these options are not meant for programs that finish in less than 1 second.
