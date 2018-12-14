@@ -84,17 +84,29 @@ mon : pid 50413
 The original features were simply to keep a command running. We wanted to add how much cpu and memory the command uses. So we added 3 new features to the original project. 
 
 * Network
+This feature uses /sys/class/net files to display network information such as packets per seconds and network traffic.
+With this feature, you can see suddenly increasing network traffic.
 
 ```
-
 $ mon -n 
-
+          time received b/s transmit b/s received pk/s transmit pk/s
+12-13 19:04:36       40 b/s      158 b/s        1 pk/s        1 pk/s
+12-13 19:04:37       40 b/s      158 b/s        1 pk/s        1 pk/s
+12-13 19:04:38       40 b/s      158 b/s        1 pk/s        1 pk/s
+12-13 19:04:39       40 b/s      158 b/s        1 pk/s        1 pk/s
+12-13 19:04:40      520 b/s      534 b/s        9 pk/s        5 pk/s
+12-13 19:04:41      600 b/s      628 b/s       10 pk/s        6 pk/s
+12-13 19:04:42      440 b/s      440 b/s        8 pk/s        4 pk/s
+12-13 19:04:43      720 b/s      722 b/s       12 pk/s        7 pk/s
+12-13 19:04:44      440 b/s      440 b/s        8 pk/s        4 pk/s
+12-13 19:04:45       40 b/s      158 b/s        1 pk/s        1 pk/s
 ```
 
 * CPU and Memory usage
+This feature allows you to see CPU usage and memory usage per process.
+
 
 ```
-
 $ mon -M "./myprogram"
 mon : child 29209
 mon : sh -c "./myprogram"
@@ -104,8 +116,45 @@ mon : sh -c "./myprogram"
 54.3  0.4 myprogram
 %CPU %MEM CMD
 55.2  0.5 myprogram
-
 ```
 
 # 6. Restrictions
 Options we added are not meant to be used for monitoring programs that don't use the cpu a lot. Also these options are not meant for programs that finish in less than 1 second.
+
+<pre><code>// display memory and CPU usage
+      if (monitor->memory) {
+        char mpid[10];
+        sprintf(mpid, "%d", getpid());    /* the process with this pid starts the command */
+                                          /* casting for execlp */
+        pid2 = fork();
+        if (pid2 == 0) {    /* child */
+          int i;
+          pid_t ppid = getppid();         /* get pid for the process that runs the command */
+          sleep(1);                       
+          do {    /* keep displaying until the monitoring process dies */
+            if (fork() == 0) {  
+              signal(SIGTERM, SIG_DFL);
+              signal(SIGQUIT, SIG_DFL);
+              execlp("ps", "ps", "-p", mpid, "-o", "%cpu,%mem,cmd", (char *)0);
+              perror("execl()");
+              exit(1);
+            } else {
+              wait(NULL);
+              sleep(1);
+            }
+          } while(kill(ppid, 0) == 0);     /* until monitoring process dies */
+          exit(0);
+        }
+        // waitpid(pid2, NULL, 0);
+      }
+</code></pre>
+
+
+# 7. Improvements to make
+* monitor two or more processes at the same time
+* monitor network useage for a single process
+
+# 8. Problems with implementation
+
+* It was difficult to read the status of the process we monitor, during execution of the process.
+* We had some hard moments because of the way processes are handled between different OS
