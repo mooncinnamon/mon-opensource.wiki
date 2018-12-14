@@ -152,9 +152,9 @@ Options we added are not meant to be used for monitoring programs that don't use
 
 # 7. Improvements to make
 * monitor two or more processes at the same time
-* monitor network useage for a single process
+* monitor network usage for a single process
 
 # 8. Problems with implementation
 
-* It was difficult to read the status of the process we monitor, during execution of the process.
-* We had some hard moments because of the way processes are handled between different OS
+* It was difficult to read the status of the process we monitor right after the execution of the process.
+* We had some hard moments because of the way processes are handled between different OS.
